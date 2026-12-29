@@ -39,7 +39,7 @@ spec:
         readinessProbe:
           periodSeconds: 5
           grpc:
-            port: 808
+            port: 8080
         livenessProbe:
           periodSeconds: 5
           grpc:
